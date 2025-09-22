@@ -165,8 +165,8 @@ a{
 .secondpage-images{
     width: 100%;
     display: flex;
-    justify-content: center;
-    gap: 20px;
+    justify-content: left;
+    gap: 25px;
 
 }
 .secondpage img{
@@ -353,12 +353,19 @@ margin-top: 60px;
     padding-top: 25px;
 }
 .img-6 img{
-    width: 400px;
+    width: 700px;
+    height: 400px;
 }
 .text-6{
     font-family: 'Times New Roman', Times, serif;
     padding-left: 10px;
     font-size: x-large;
+    padding-top: 30px;
+}
+.h2-6{
+    font-size: x-large;
+    padding-left: 30px;
+    font-weight: bolder;
 }
 .para1-6{
     padding-top: 30px;
@@ -635,7 +642,139 @@ padding-right: 50px;
     border: 1px solid yellow;
     background-color: transparent;
 }
+.logo{
+    width: 100px;
+    height: 100px;
+    
+}
+.tele{
+   
+    width: 50px;
+    height: 30px;
+}
+.x{
+    width: 50px;
+    height: 30px;
+}
+.linkdin{
+    
+    width: 50px;
+    height: 30px;
+}
+
+ .last{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(31, 30, 30);   
+}
+.first-last{
+    display: flex;
+    
+}
+.last-img{
+    display: flex;
+   flex-direction: column;
+    padding-top: 150px;
+}
+.last-texts{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+    padding-left: 150px;
+}
+.para1-last{
+    padding-left: 50px;
+}
+.para2-last{
+    padding-left: 50px;
+}
+.para3-last{
+    padding-left: 50px;
+}
+
+.side-img{
+    text-align: end;
+    padding-bottom: 100px;
+
+}
+.side-img p{
+    text-align: right;
+}
+
+/* .side-img{
+    display: flex;
+    justify-content: right;
+    padding-left: 250px;
+    padding-top: 150px;
+} */
+.img-side img{
+    
+    width: 100px;
+    height: 100px;
+}
+.list-last{
+    color: white;
+   
+}
+.cards-last p{
+    
+color: white;
+font-weight: bolder;
+font-size: large;
+}
+.cards-last{
+    color: white;
+    width: 300px;
+    
+}
 .last{
+  display: flex;
+  justify-content: space-between;
+}
+.lis1{
+    padding-top: 10px;
+}
+.lis2{
+    padding-top: 10px;
+}
+.lis3{
+    padding-top: 10px;
+}
+.list1-last,.list2-last,.list3-last{
+    list-style: none;
+}
+.list1-last li::before{
+    content: "◆︎";
+    color: yellow;
+}
+.list2-last li::before{
+    content: "◆︎";
+    color: yellow;
+}
+.list3-last li::before{
+    content: "◆︎";
+    color: yellow;
+}
+.p-last{
+    text-align: right;
+}
+.footer{
+    background-color: rgb(46, 45, 45);
+}
+.footer p{
+    text-align: center;
+    color: rgb(83, 83, 83);
+    padding-top: 50px;
+} 
+.p-last{
+    display: block;
+    justify-content: right;
+}
+.p-last p{
+    padding-left: 550px;
+    font-size: x-large;
+}
+/* .last{
     width: 100%;
     height: 100vh;
     background-color: rgb(31, 30, 30);
@@ -714,8 +853,8 @@ padding-right: 50px;
 .list3-last li::before{
     content: "◆︎";
     color: yellow;
-}
-.side-img img{
+} */
+/* .side-img img{
     
     width: 100px;
     height: 100px;
@@ -726,9 +865,19 @@ padding-right: 50px;
     position: relative;
 }
 .right-last p{
-    display: inline-block;
+    display: block;
     position:absolute
 }
 .right-last a{
-   d
+   display: block;
 }
+.footer{
+    width: 100%;
+    height: 100px;
+    background-color: rgb(31, 30, 30);
+}
+.footer p{
+    text-align: center;
+    color: rgb(83, 83, 83);
+    padding-top: 50px;
+} */
